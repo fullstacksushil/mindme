@@ -1,0 +1,17 @@
+{
+  "name": "mindme-factory",
+  "private": true,
+  "type": "module",
+  "description": "The factory scripts of this repo: the dev dependencies of the sf-kit agent scripts, and the check that agents run.",
+  "scripts": {
+    "prepare": "git config core.hooksPath .githooks || true",
+    "check": "cargo fmt --check && cargo clippy --all-targets -- -D warnings && cargo test --locked",
+    "check:fast": "cargo clippy --all-targets -- -D warnings",
+    "build": "cargo build --locked"
+  },
+  "devDependencies": {
+    "@ai-hero/sandcastle": "^0.14.1",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  }
+}
